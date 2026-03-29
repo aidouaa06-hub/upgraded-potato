@@ -1,0 +1,50 @@
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #fc86f2;}
+
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+
+}
+.navigation ul{
+     display:flex;
+    list-style-type: none;
+    gap: 1rem;
+
+}
+.navigation a{
+    text-decoration: none;
+    color: #ffffff;
+ font-weight:600px;
+}
+ .navigation a:hover{
+    text-decoration: none;
+    color: rgb(179, 10, 246);
+    
+
+    
+}
+hr{
+    opacity: 50%;}
+    .herosub ul{
+          display: flex;
+    list-style-type: none;
+    gap: 2rem;
+    }
+.herosub a{
+     text-decoration: none;
+    color:#ffffff;
+}
+.herosub a:hover{
+    text-decoration: none;
+    color: rgb(12, 35, 243);}
